@@ -4,6 +4,7 @@ Automação de testes E2E do fluxo de carrinho na loja de demonstração da EBAC
 Os testes foram desenvolvidos com Cypress 13, seguindo boas práticas e utilizando Custom Commands para reutilização de código.
 
 🚀 Cenários Automatizados
+
 ✔ Adicionar produto ao carrinho
 
 Fluxo completo selecionando tamanho, cor e validando inclusão.
@@ -17,15 +18,25 @@ Valida atualização e recálculo do item no carrinho.
 Valida comportamento ao excluir o produto e carrinho vazio.
 
 📁 Estrutura do Projeto
+
 cypress/
+
   ├── e2e/
+
   │     └── carrinho.cy.js
+
   ├── fixtures/
+
   ├── support/
+
         ├── commands.js
+
         └── e2e.js
+
 cypress.config.js
+
 package.json
+
 README.md
 
 🛠 Instalação
